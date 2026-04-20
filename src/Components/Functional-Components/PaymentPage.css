@@ -1,0 +1,211 @@
+.credit-card-form {
+  width: 80%;
+  padding: 20px;
+  margin-left: 50px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+.credit-card-form input[type="text"], 
+.credit-card-form input[type="number"] {
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 5px;
+  border-bottom: 1px solid #ccc;
+  outline: none;
+  border-radius: 5px;
+}
+
+.payment-page-btn{
+  border: 1px solid;
+  width: 50%;
+  margin-left: 150px;
+  padding: 5px;
+  background-color: #3906c5;
+  color: #fff;
+}
+
+.required {
+  color: red;
+}
+
+.cc-cvv{
+  margin-left: 240px;
+}
+
+.payment-product-info-main {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.payment-product-info {
+  width: 45%; /* Adjust as per your design */
+  margin-bottom: 20px;
+  padding: 10px;
+  margin-left: 5px;
+  margin-right: 5px;
+  margin-top: 10px;
+  box-sizing: border-box;
+  padding-left: 10px;
+}
+
+.payment-product-info img {
+  width: 100%;
+  border: 1px solid #cac6c6;
+  border-radius: 5px;
+  height: auto;
+}
+
+.payment-product-details {
+  padding: 10px;
+}
+
+.payment-product-brand {
+  color: #6B240C;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-align: center;
+}
+
+.payment-product-title {
+  margin-top: 5px;
+  font-weight: 500;
+  margin-bottom: 5px;
+}
+
+.payment-product-price {
+  color: #6B240C;
+  letter-spacing: 1px;
+  font-weight: bold;
+}
+
+.payment-page-container {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  width: 100%;
+  padding: 10px;
+}
+
+.payment-products-container-left {
+  margin-top: 10px;
+  width: 40%;
+  background-color: #FAF9F9;
+  height: auto;
+  border-right: 3px solid;
+}
+
+.payment-products-container-right {
+  width: 60%;
+  height: auto;
+  margin-top: 10px;
+}
+
+.pay-type {
+  display: flex; /* Add this */
+  flex-direction: row; /* Add this */
+}
+
+.credit-debit-card-h2{
+  padding: 10px;
+  border: 1px solid;
+  cursor: pointer;
+  margin-top: 20px;
+  margin-left: 280px;
+  margin-bottom: 20px
+}
+
+.credit-debit-card-he2{
+  margin-left: 25px;
+  padding: 10px;
+  border: 1px solid;
+  margin-top: 20px;
+  cursor: pointer;
+}
+
+.credit-debit-card-h3{
+  width: 40%;
+  margin-top: 20px;
+  margin-left: 250px;
+  text-align: center;
+  padding: 5px;
+  background-color: #067710;
+  color: #fff;
+}
+
+.placeorder-btn{
+  margin-left: 250px;
+  width: 40%;
+  padding: 5px;
+  background-color: #3906c5;  
+  color: #fff;
+  margin-top: 20px;
+}
+
+.input-row {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.input-row label,
+.input-row input,
+.input-row .error {
+  margin-right: 10px;
+}
+
+.user-order-payment{
+  margin-left: 25px;
+  margin-top: 20px;
+  letter-spacing: 1px;
+  font-weight: 500;
+  font-size: 20px;
+}
+
+.payment-success-message {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: fixed;
+  top: 90%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: #4caf50;
+  color: white;
+  padding: 20px;
+  border-radius: 5px;
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.2);
+}
+
+.payment-success-message img {
+  width: 30px;
+  height: 30px;
+  margin-right: 10px;
+}
+
+
+.custom-card-error-message {
+  margin-top: 10px;
+  padding: 10px;
+  color: #fff;
+  background-color: #f73939;
+  border-radius: 5px;
+  animation: shake 0.5s ease-in-out; /* Add animation */
+}
+
+@keyframes shake {
+  0% { transform: translateX(0); }
+  20% { transform: translateX(-5px); }
+  40% { transform: translateX(5px); }
+  60% { transform: translateX(-5px); }
+  80% { transform: translateX(5px); }
+  100% { transform: translateX(0); }
+}
+
+.shake {
+  animation: shake 0.5s ease-in-out;
+}
+
+.custom-card-error-div {
+  margin-left: 155px;
+}

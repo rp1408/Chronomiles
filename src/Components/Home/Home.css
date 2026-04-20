@@ -1,0 +1,305 @@
+.img-slider img {
+    height: 500px;
+    width: 1605px;
+}
+
+h2 {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+    font-size: 25px;
+    color: black;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+}
+
+.category-heading{
+  display: flex;
+    justify-content: center;
+    margin-top: 40px;
+    font-size: 25px;
+    padding: 5px;
+    color: black;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.card-view{
+    background-color: #FFFBF5;
+    max-width: 90%;
+    margin-top: 20px;
+    margin-left: 75px;
+}
+
+.image-container{
+    position: relative;
+      display: inline-block;
+}
+
+.overlay-text-h4{
+    position: absolute;
+    top: 20%;
+    left: 13%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center;
+    padding: 10px;
+    font-weight: 900;
+    letter-spacing: .15em;
+    text-transform: uppercase;
+    font-size: 80%;
+}
+
+.overlay-text-h2{
+    position: absolute;
+      top: 37%;
+      left: 26%;
+      transform: translate(-50%, -50%);
+      color: white;
+      font-size: 30px;
+      font-weight: 300;
+      text-align: center;
+      padding: 10px;
+      font-size: "Roboto Slab",serif;
+      letter-spacing: 1px;
+      text-align: left;
+}
+
+.overlay-text-h{
+  position: absolute;
+    top: 58%;
+    left: 25%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 21px;
+    font-weight: 300;
+    text-align: left;
+    text-align: center;
+    padding: 10px;
+    font-size: "Roboto Slab",serif;
+    letter-spacing: 1px;
+}
+
+.shopnow {
+    position: absolute;
+    border: none;
+    top: 70%;
+    left: 8%;
+    font-size: 18px;
+    background: #e26152;
+    color: white;
+    text-transform: uppercase;
+    padding: 10px 20px;
+    transition-duration: 0.2s;
+    letter-spacing: 3px;
+    transition: all 0.15s linear;
+   }
+   
+   .shopnow:hover {
+    color: white;
+    background: #e95444;
+   }
+
+   .overlay-text1-h2{
+    position: absolute;
+    top: 40%;
+    left: 20%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 35px;
+    font-weight: bold;
+    text-align: center;
+    padding: 10px;
+    letter-spacing: 10px;
+}
+
+.explorenow {
+    position: absolute;
+    top: 70%;
+    left: 208px;
+  align-items: center;
+  background-color: #fff;
+  border: 2px solid white;
+  box-sizing: border-box;
+  color: #000;
+  cursor: pointer;
+  display: inline-flex;
+  fill: #000;
+  font-family: Inter,sans-serif;
+  font-size: 16px;
+  font-weight: 550;
+  height: 48px;
+  justify-content: center;
+  letter-spacing: 1px;
+  line-height: 24px;
+  min-width: 140px;
+  outline: 0;
+  padding: 0 17px;
+  text-align: center;
+  text-decoration: none;
+  transition: all .3s;
+  touch-action: manipulation;
+  cursor: not-allowed;
+}
+
+.explorenow:focus {
+  color: #171e29;
+}
+
+.explorenow:hover {
+  border-color: black;
+  color: black;
+  fill: black;
+}
+
+.explorenow:active {
+  border-color: white;
+  color: black;
+  fill: black;
+}
+
+@media (min-width: 768px) {
+  .explorenow {
+    min-width: 170px;
+  }
+}
+
+.overlay-text2 h2{
+    position: absolute;
+      top: 50%;
+      left: 1100px;
+      transform: translate(-50%, -50%);
+      color: black;
+      font-size: 24px;
+      font-weight: bold;
+      text-align: center;
+      padding: 10px;
+      letter-spacing: 1px;
+
+}
+
+.discovernow {
+  position: absolute;
+  top: 35%;
+  left: 1015px;
+  align-items: center;
+  background-color: #fff;
+  border: 2px solid white;
+  box-sizing: border-box;
+  color: #000;
+  cursor: pointer;
+  display: inline-flex;
+  fill: #000;
+  font-family: Inter,sans-serif;
+  font-size: 15px;
+  font-weight: 550;
+  height: 48px;
+  justify-content: center;
+  letter-spacing: 1px;
+  line-height: 24px;
+  min-width: 140px;
+  outline: 0;
+  padding: 0 17px;
+  text-align: center;
+  text-decoration: none;
+  transition: all .3s;
+  touch-action: manipulation;
+  cursor: not-allowed;
+}
+
+.discovernow:focus {
+  color: #171e29;
+}
+
+.discovernow:hover {
+  border-color: black;
+  color: black;
+  fill: black;
+  border: dotted 1px #000;
+}
+
+.discovernow:active {
+  border-color: white;
+  color: black;
+  fill: black;
+}
+
+@media (min-width: 768px) {
+  .discovernow {
+    min-width: 170px;
+  }
+}
+
+.overlay-text3 h2{
+    position: absolute;
+      top: 30%;
+      left: 1100px;
+      transform: translate(-50%, -50%);
+      color: white;
+      font-size: 24px;
+      font-weight: bold;
+      text-align: center;
+      padding: 10px;
+      letter-spacing: 1px;
+}
+
+.collection {
+    position: absolute;
+    top: 50%;
+    left: 1015px;
+    align-items: center;
+    background-color: transparent;
+    border: 2px dotted white;
+    box-sizing: border-box;
+    color: white;
+    cursor: pointer;
+    display: inline-flex;
+    fill: white;
+    font-family: 'Montserrat',sans-serif;
+    font-size: 15px;
+    font-weight: 550;
+    height: 48px;
+    justify-content: center;
+    line-height: 24px;
+    min-width: 150px;
+    outline: 0;
+    padding: 0 17px;
+    text-align: center;
+    text-decoration: none;
+    transition: all .3s;
+    touch-action: manipulation;
+    letter-spacing: 1px;
+  }
+  
+  .collection:focus {
+    color: #171e29;
+  }
+  
+  .collection:hover {
+    border-color: black;
+    color: wheat;
+    border: dotted 1px #99702b;
+  }
+  
+  .collection:active {
+    border-color: white;
+    color: black;
+    fill: black;
+  }
+  
+  @media (min-width: 768px) {
+    .collection {
+      min-width: 170px;
+    }
+  }
+
+  .homes-offers{
+    width: 100%;
+    background-color: #edede4;
+    color: black;
+    padding: 10px;
+    text-align: center;
+}

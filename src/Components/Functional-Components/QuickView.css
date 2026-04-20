@@ -1,0 +1,118 @@
+.quickview-popup{
+    display: flex;
+    flex-direction: row;
+    height: 100%;
+    width: 60%;
+    position: relative;
+    justify-content: center;
+    margin-top: 50px;
+    margin-left: 320px;
+    padding: 50px;
+    background-color: #F7F7F7;
+    border-radius: 3%;
+}
+
+.quickview-content-left{
+    width: 35%;
+    margin-left: 10px;
+    background-color: white;
+}
+
+.quickview-content-left img{
+    align-items: center;
+    box-shadow: 6px 0px 10px -2px rgba(0, 0, 0, 0.25);
+}
+
+.quickview-content-right{
+    width: 65%;
+    margin-left: 40px;
+    background-color: white;
+    box-shadow: 6px 0px 10px -2px rgba(0, 0, 0, 0.25);
+}
+
+.quickview-no{
+    margin-left: 20px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+}
+
+.quickview-name{
+    margin-left: 20px;
+    margin-top: 10px;
+    font-weight: 400;
+    letter-spacing: 1px;
+}
+
+.quickview-name span{
+    margin-left: 5px;
+    color: #994D1C;
+    font-weight: 500;
+    letter-spacing: 1px;
+}
+
+.quickview-des{
+    margin-top: 10px;
+    margin-left: 20px;
+    font-weight: 400;
+    letter-spacing: 1px;
+}
+
+.quickview-underline{
+    width: 90%;
+    border: 1px solid;
+    margin-top: -10px;
+    margin-left: 20px;
+}
+
+.close-tab {
+    position: fixed;
+    top: 50px;
+    left: 320px; 
+}
+
+.close-tab button {
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+    font-size: 18px;
+    align-items: center;
+    justify-content: center;
+    background-color: black;
+    color: white;
+}
+
+.quickview-option{
+    width: auto;
+    display: flex;
+}
+
+.color{
+    margin-left: 20px;
+    margin-top:  15px;
+    font-weight: 400;
+}
+
+.color span{
+    color: #994D1C;
+    font-weight: 500;
+    letter-spacing: 1px;
+}
+
+.viewbtn{
+    width: 450px;
+    height: 40px;
+    border: 1px solid;
+    margin-left: 20px;
+    margin-top: 20px;
+    background-color: black;
+    color: white;
+    opacity: 0.5px;
+    letter-spacing: 1px;
+}
+
+.viewbtn:hover{
+    opacity: 1px;
+    background-color: black;
+    color: white;
+}

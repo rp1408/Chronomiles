@@ -1,0 +1,41 @@
+.logo-heading {
+    text-align: center;
+    background-color: #FAF9F6;
+    margin: 20px;
+}
+
+.logo-heading h2 {
+    color: #000;
+    letter-spacing: 2px;
+    font-size: 30px;
+    font-weight: 900;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.logo-container {
+    display: grid;
+    grid-template-columns: repeat(5, 0.1fr);
+    margin-bottom: 100px;
+    margin-top: -20px;
+    gap: 20px;
+    padding-left: 85px;
+    padding-top: 30px;
+    padding-bottom: 50px;
+    background-color: #FAF9F6;
+
+}
+
+.logo-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    width: 250px;
+    cursor: pointer;
+}
+
+.logo-row img {
+    max-width: 55%;
+    max-height: 100%;
+}

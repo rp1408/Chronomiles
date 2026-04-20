@@ -1,0 +1,15 @@
+.counter span {
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: #85A389;
+    height: 20px;
+    width: 20px;
+    padding: 4px;
+    font-size: 16px;
+    color: #D4E2D4;
+    margin-bottom: 40px;
+    margin-left: -20px;
+}

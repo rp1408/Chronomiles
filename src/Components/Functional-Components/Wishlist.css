@@ -1,0 +1,198 @@
+@keyframes slideInFromBottom {
+    0% {
+        opacity: 0;
+        transform: translateY(100%);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.wishlist-heading{
+    text-align: center;
+    margin-top: 50px;
+    font-size: 30px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+
+.wishlist-items-container {
+    display: flex;
+    flex-direction: row;
+    width: 1300px;
+    margin: 20px auto;
+    padding: 30px;
+    animation: slideInFromBottom 1.0s ease-out; 
+}
+
+.wishlist-product-info {
+    width: 23%;
+    background-color: #fff;
+    margin-bottom: 20px;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.wishlist-product-info img {
+    max-width: 100%;
+    padding: 20px;
+    border: 1px solid #cac6c6;
+    border-radius: 10px;
+    height: auto;
+}
+
+.wishlist-product-brand{
+    color: #6B240C;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-align: center;
+    border: 1px solid #cac6c6;
+}
+
+
+.wishlist-product-details {
+    padding: 10px;
+}
+
+.wishlist-product-title {
+    margin-top: 5px;
+    font-weight: 500;
+    margin-bottom: 5px;
+}
+
+.wishlist-product-price {
+    color: #6B240C;
+    letter-spacing: 1px;
+    font-weight: bold;
+}
+
+.wishlist-product-Cart-Remove{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+}
+
+.wishlist-product-move-Cart{
+    border: 1px solid #cac6c6;
+    width: 60%;
+    height: 35px;
+    margin-top: 10px;
+    padding: 5px;
+    background-color: #FFFBF5;
+}
+
+.wishlist-product-remove{
+    border: 1px solid #cac6c6;
+    width: 40%;
+    height: 35px;
+    margin-top: 10px;
+    padding: 5px;
+    margin-left: 10px;
+    background-color: #FFFBF5;
+}
+
+.wishlist-product-count{
+    text-align: center;
+    font-size: 18px;
+    font-weight: 400;
+    letter-spacing: 1px;
+}
+
+/* Wishlist.css */
+.wishlist-custom-message {
+    display: flex;
+    position: absolute;
+    margin-top: 95px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: green;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    z-index: 999;
+    opacity: 0;
+  }
+
+  .BsBagCheckFill{
+    margin-right: 10px;
+    margin-top: 5px;
+  }
+
+  .MdDelete{
+    margin-right: 5px;
+    margin-top: 5px;
+  }  
+
+  .red {
+    background-color: #A0153E;
+  }
+  
+  .green {
+    background-color: green;
+  }
+  
+  .slide-in-from-top {
+    animation: slideInFromTop 0.5s forwards;
+  }
+  
+  @keyframes slideInFromTop {
+    0% {
+      top: -50px;
+      opacity: 0;
+    }
+    100% {
+      top: 0;
+      opacity: 1;
+    }
+  }
+  
+  .empty-wish{
+    margin-top: 20px;
+    text-align: center;
+    letter-spacing: 1px;
+    font-size: 30px;
+    font-weight: 600;
+}
+
+.empty-wish-lbl{
+    margin-top: 8px;
+    display: flex;
+    font-size: 17px;
+    font-weight: 500;
+    color: #607274;
+    align-items: center;
+    justify-content: center;
+}
+
+.empty-wish-lbl1{
+    margin-top: 1px;
+    font-size: 17px;
+    display: flex;
+    font-weight: 500;
+    color: #607274;
+    align-items: center;
+    justify-content: center;
+}
+
+.backtoshopWish{
+    margin-top: 10px;
+    width: 12%;
+    height: 40px;
+    padding: 5px;
+    border-radius: 5px;
+    margin-left: 680px;
+    text-decoration: none !important;
+    display: flex;
+    align-items: center;
+    background-color: #ff721d!important;
+    color: #fff;
+    justify-content: center;
+}
+
+.emptywishimg{
+    margin-top: 50px;
+    width: 10%;
+    margin-left: 680px;
+}

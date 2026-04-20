@@ -1,0 +1,143 @@
+/* Styles for the discount-div container */
+.discount-div {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+  }
+  
+  .discount-image {
+    margin-top: 30px;
+    margin-bottom: 30px;
+    position: relative;
+    text-align: center;
+    width: 100%;
+  }
+  
+  .discount-image img {
+    width: 100%;
+    height: auto;
+  }
+  
+  .discount-txt h4{
+    position: absolute;
+    top: 25%;
+    left: 10%;
+    border-radius: 5px;
+    color: white;
+    font-weight: 600;
+    font-size: 20px;
+    font-family: 'Montserrat', sans-serif;
+
+  }
+  
+  .discount-txt1 h2{
+    border-radius: 5px;
+    position: absolute;
+    color: white;
+    top: 20%;
+    left: 5%;
+    font-family: 'Montserrat', sans-serif;
+
+  }
+  
+  .discount-btn {
+    display: flex;
+  }  
+
+  .men {
+    position: absolute;
+    border: none;
+    top: 35%;
+    left: 68%;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    background: transparent;
+    color: white;
+    border: solid 1px gainsboro;
+    padding: 10px 25px;
+    border-radius: 2px;
+    transition-duration: 0.2s;
+    letter-spacing: 1px;
+  }
+
+  .men:before {
+    content: "» ";
+    opacity: 0;
+    margin-left: -15px;
+    transition-duration: 0.2s;
+   }
+   
+   .men:hover:before {
+    margin-left: 0px;
+    opacity: 1;
+   }
+  
+   .women {
+    position: absolute;
+    border: none;
+    top: 35%;
+    left: 80%;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    background: transparent;
+    color: white;
+    border: solid 1px gainsboro;
+    padding: 10px 25px;
+    border-radius: 2px;
+    transition-duration: 0.2s;
+    letter-spacing: 1px;
+  }
+
+  .women:before {
+    content: "» ";
+    opacity: 0;
+    margin-left: -15px;
+    transition-duration: 0.2s;
+   }
+   
+   .women:hover:before {
+    margin-left: 0px;
+    opacity: 1;
+   }
+
+  .discount-btn {
+    display: flex;
+  }
+  
+  .flexbox-container {
+    display: flex;
+    margin-bottom: 50px;
+    margin-top: 50px;
+  }
+  
+  .left-section{
+      margin-left: 30px;
+      height: auto;
+      width: auto;
+  }
+  
+  .left-section,
+  .right-section {
+    flex: 1;
+  }
+  
+  .right-section {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .top-images,
+  .bottom-images {
+    display: flex;
+    width: 350px;
+    height: 100%;
+    gap: 5px;
+    margin-left: 0px;
+    margin: 2px;
+  }
+  
+  .mainleft img {
+    width: 100%;
+    height: auto;
+    margin: 5px;
+  }

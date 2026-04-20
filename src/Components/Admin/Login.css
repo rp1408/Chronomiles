@@ -1,0 +1,61 @@
+  .Admin-login-container {
+    width: 400px;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin-left: 550px;
+    margin-top: 180px;
+  }
+  
+  .admin-login-heading {
+    text-align: center;
+    margin-bottom: 20px;
+    color: black;
+    font-size: 20px;
+    letter-spacing: 1px;
+  }
+  
+  .admin-login-form-group {
+    margin-bottom: 20px;
+  }
+  
+  .admin-login-label {
+    display: block;
+    margin-bottom: 5px;
+    color: #333;
+  }
+  
+  .admin-login-text{
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    outline: none;
+  }
+
+  .admin-login-password{
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    outline: none;
+  }
+  
+  .admin-login-btn {
+    width: 100%;
+    padding: 10px;
+    background-color: #cc8a27;
+    border: none;
+    border-radius: 3px;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+    margin-bottom: 15px;
+    margin-top: 20px;
+  }
+
+  .admin-password-hint{
+    margin-left: 80px;
+    color: #c91111;
+}
